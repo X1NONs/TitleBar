@@ -93,7 +93,7 @@ else
   echo "WARNING: no objdump-compatible tool found; skipped main/fork disassembly check." >&2
 fi
 
-OUTPUT_NAME="Titlebar_V${VERSION}.elf"
+OUTPUT_NAME="TitleBar_V${VERSION}.elf"
 DIST="${ROOT}/dist"
 mkdir -p "${DIST}"
 TEMP_OUTPUT="${DIST}/.${OUTPUT_NAME}.tmp"
